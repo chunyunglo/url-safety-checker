@@ -1,0 +1,157 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "url",
+        "example": "https://www.google.com/search?q=cats"
+      },
+      "status": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "status",
+        "example": "ok"
+      },
+      "verdict": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "verdict",
+        "example": "low_risk"
+      },
+      "riskScore": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "description": "riskScore",
+        "example": 0
+      },
+      "signals": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "description": "signals",
+        "example": []
+      },
+      "summary": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "summary",
+        "example": "No risk signals found (heuristic check, not a guarantee)."
+      },
+      "host": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "host",
+        "example": "www.google.com"
+      },
+      "registeredDomain": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "registeredDomain",
+        "example": "google.com"
+      },
+      "scheme": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "scheme",
+        "example": "https"
+      },
+      "impersonates": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "impersonates",
+        "example": ""
+      },
+      "error": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "error",
+        "example": ""
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "url",
+          "status",
+          "verdict",
+          "riskScore",
+          "signals",
+          "summary",
+          "host",
+          "registeredDomain",
+          "scheme",
+          "impersonates",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "url"
+          },
+          "status": {
+            "label": "status"
+          },
+          "verdict": {
+            "label": "verdict"
+          },
+          "riskScore": {
+            "label": "riskScore"
+          },
+          "signals": {
+            "label": "signals"
+          },
+          "summary": {
+            "label": "summary"
+          },
+          "host": {
+            "label": "host"
+          },
+          "registeredDomain": {
+            "label": "registeredDomain"
+          },
+          "scheme": {
+            "label": "scheme"
+          },
+          "impersonates": {
+            "label": "impersonates"
+          },
+          "error": {
+            "label": "error"
+          }
+        }
+      }
+    }
+  }
+}
