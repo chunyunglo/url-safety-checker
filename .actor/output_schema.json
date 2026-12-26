@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of URL Safety Checker (Phishing Link Scanner)",
+  "description": "Check up to 100 URLs per call for phishing and malware warning signs such as lookalike brand domains, IP hosts, punycode, shorteners and risky TLDs. Returns a risk score and verdict per URL. Offline heuristics, no API key.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
