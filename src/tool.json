@@ -1,0 +1,23 @@
+{
+  "name": "url-safety-checker",
+  "description": "Check up to 100 URLs per call for phishing and malware warning signs such as lookalike brand domains, IP hosts, punycode, shorteners and risky TLDs. Returns a risk score and verdict per URL. Offline heuristics, no API key.",
+  "pricing": {
+    "event": "urlchecked",
+    "title": "URL checked",
+    "usd": 0.001,
+    "per": "row"
+  },
+  "input": {
+    "type": "object",
+    "properties": {
+      "urls": {
+        "title": "URLs",
+        "type": "array",
+        "description": "List of URLs to check, 1 to 100 items, each up to 2048 characters. http and https URLs are accepted; a URL without a scheme is treated as https. Example: https://example.com/login"
+      }
+    },
+    "required": [
+      "urls"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "description": "url",
+        "example": "https://www.google.com/search?q=cats"
+      },
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "verdict": {
+        "description": "verdict",
+        "example": "low_risk"
+      },
+      "riskScore": {
+        "description": "riskScore",
+        "example": 0
+      },
+      "signals": {
+        "description": "signals",
+        "example": []
+      },
+      "summary": {
+        "description": "summary",
+        "example": "No risk signals found (heuristic check, not a guarantee)."
+      },
+      "host": {
+        "description": "host",
+        "example": "www.google.com"
+      },
+      "registeredDomain": {
+        "description": "registeredDomain",
+        "example": "google.com"
+      },
+      "scheme": {
+        "description": "scheme",
+        "example": "https"
+      },
+      "impersonates": {
+        "description": "impersonates",
+        "example": ""
+      },
+      "error": {
+        "description": "error",
+        "example": ""
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "url",
+          "status",
+          "verdict",
+          "riskScore",
+          "signals",
+          "summary",
+          "host",
+          "registeredDomain",
+          "scheme",
+          "impersonates",
+          "error"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "url"
+          },
+          "status": {
+            "label": "status"
+          },
+          "verdict": {
+            "label": "verdict"
+          },
+          "riskScore": {
+            "label": "riskScore"
+          },
+          "signals": {
+            "label": "signals"
+          },
+          "summary": {
+            "label": "summary"
+          },
+          "host": {
+            "label": "host"
+          },
+          "registeredDomain": {
+            "label": "registeredDomain"
+          },
+          "scheme": {
+            "label": "scheme"
+          },
+          "impersonates": {
+            "label": "impersonates"
+          },
+          "error": {
+            "label": "error"
+          }
+        }
+      }
+    }
+  }
+}
